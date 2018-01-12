@@ -34,6 +34,7 @@ It's rather easy to add boards to Laine.jpeg. It only takes ~5 lines.
 | `desc1` | This is the short description of the board that shows up in the board listing and in the header. | `Random` |
 | `desc2` | This is the longer description of the board that shows up under the header. | `A mix of AIDS, cancer, and Smallpox.` |
 | `rank` | This is the rank in the boards that it places in. It starts at one and goes up. 1 is the top. | `1` |
+| `noimg` | Enable this for a text only board. | `(not set)` |
 
 ## Adding roles
 
